@@ -1,0 +1,6 @@
+{
+  "name": "Retro Grid Runner",
+  "description": "An addictive, visually stunning 3D-perspective synthwave grid game where you dodge obstacles, collect energy cores, buy upgrades, and set high scores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
